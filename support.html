@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>FaceDeck: Learn Names Support</title>
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+  <main>
+    <header class="site-header">
+      <p class="eyebrow">FaceDeck: Learn Names</p>
+      <h1>Support</h1>
+      <p class="intro">Need a hand with your roster? Email <a href="mailto:support@commutedash.com">support@commutedash.com</a>.</p>
+    </header>
+
+    <section aria-labelledby="add">
+      <h2 id="add">Add a member</h2>
+      <p>Open the Roster tab and tap <strong>Add Member</strong>. Enter the member's first name, last name, and city. Add a state or province; a state is required for a United States hometown. Enter the country, or leave it blank for the United States. Tap <strong>Save</strong>. FaceDeck then looks up the hometown.</p>
+    </section>
+
+    <section aria-labelledby="photos">
+      <h2 id="photos">Take or choose a photo</h2>
+      <p>Open a saved member from the Roster tab. Tap <strong>Take Photo</strong> to use the camera; the first time, iOS asks for camera permission. Line up the person's head and shoulders, take the photo, then tap <strong>Use Photo</strong> or <strong>Retake</strong>.</p>
+      <p>Or tap <strong>Choose Photo</strong> and pick a photo in the system photo picker. If it shows several people, tap the person you want and tap <strong>Next</strong>. Review the cutout and tap <strong>Use Photo</strong>.</p>
+    </section>
+
+    <section aria-labelledby="import">
+      <h2 id="import">Import a class list</h2>
+      <p>Put the file in the Files app, open the Roster tab, and tap <strong>Import</strong>. Choose the file to see the preview. <strong>Ready to Import</strong> lists rows FaceDeck can add; <strong>Rejected</strong> lists rows it cannot add and the reason for each. Tap <strong>Import</strong> to add the ready members and look up their hometowns. Import only adds members; it never changes or removes a member already in your roster.</p>
+    </section>
+
+    <section aria-labelledby="format">
+      <h2 id="format">Class list file format</h2>
+      <p>Use a UTF-8 comma-separated file. A spreadsheet's “CSV UTF-8” export works. The first line that is not blank is the header row. Header names are matched without regard to uppercase or lowercase letters, spaces, or underscores, so <code>First Name</code> and <code>first_name</code> mean the same thing.</p>
+      <p>The required columns are <code>first_name</code>, <code>last_name</code>, and <code>city</code>. The <code>state</code> column may be left out, but each United States row needs a state. The <code>country</code> column may be left out; a blank country means the United States. Other columns are ignored.</p>
+      <p>Separate fields with commas. Put a value in double quotes if it contains a comma, a double quote, or a line break; write a double quote inside a quoted value twice. Lines may end with LF or CRLF. Blank lines are skipped.</p>
+      <p>A file imports nothing if it is not UTF-8, has no non-blank header row, names a recognized column twice, or lacks a required column. In a file that can be read, a row is rejected if a required value is blank, a United States row has no state, or the same name is already in the roster or on an earlier row ready to import. Names are compared without regard to case or accents.</p>
+      <p><a href="sample-roster.csv" download="sample-roster.csv">Download the sample class list</a>, with twelve invented members.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">More help</h2>
+      <p>Email <a href="mailto:support@commutedash.com">support@commutedash.com</a> if you need help.</p>
+    </section>
+
+    <footer><a href="privacy.html">Privacy policy</a></footer>
+  </main>
+</body>
+</html>
